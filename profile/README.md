@@ -4,13 +4,22 @@
 
 <br/><br/>
 
+<a href="https://unimaker-frontend.vercel.app"><img src="./assets/cta.svg" alt="데모 바로 가기" width="420"/></a>
+
+<br/><br/>
+
 **누구나 아이디어만 있으면, 자신의 음악에 맞는 뮤직비디오를.**
 
 <br/>
 
-<a href="https://unimaker-frontend.vercel.app"><img src="https://img.shields.io/badge/Demo-Unimaker-a45cff?style=for-the-badge&labelColor=0d1117&logo=vercel&logoColor=white" alt="Demo Unimaker"/></a>
 <a href="https://dcv-lab.github.io/tutorial/"><img src="https://img.shields.io/badge/Docs-Tutorial-ff4d8d?style=for-the-badge&labelColor=0d1117&logo=readthedocs&logoColor=white" alt="Docs Tutorial"/></a>
 <a href="https://main--genai-dcv-showcase.netlify.app/"><img src="https://img.shields.io/badge/Showcase-GenAI-35a7d6?style=for-the-badge&labelColor=0d1117&logo=netlify&logoColor=white" alt="Showcase GenAI"/></a>
+
+<br/><br/>
+
+<a href="https://unimaker-frontend.vercel.app"><img src="./assets/demo.png" alt="데모 화면 미리보기. 누르면 데모로 이동합니다" width="88%"/></a>
+
+<sub>화면을 누르면 데모로 이동합니다</sub>
 
 </div>
 
