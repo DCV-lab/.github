@@ -13,7 +13,7 @@
 <br/>
 
 <a href="https://dcv-lab.github.io/tutorial/"><img src="https://img.shields.io/badge/Docs-Tutorial-ff4d8d?style=for-the-badge&labelColor=0d1117&logo=readthedocs&logoColor=white" alt="Docs Tutorial"/></a>
-<a href="https://team-showcase-six.vercel.app"><img src="https://img.shields.io/badge/Showcase-GenAI-35a7d6?style=for-the-badge&labelColor=0d1117&logo=vercel&logoColor=white" alt="Showcase GenAI"/></a>
+<a href="https://dcv-showcase.vercel.app"><img src="https://img.shields.io/badge/Showcase-GenAI-35a7d6?style=for-the-badge&labelColor=0d1117&logo=vercel&logoColor=white" alt="Showcase GenAI"/></a>
 
 <br/><br/>
 
@@ -66,7 +66,7 @@ Stable Diffusion과 Deforum을 바탕으로 텍스트와 그림에서 영상을 
 | [tutorial](https://github.com/DCV-lab/tutorial) | GenAI 전시 소개와 튜토리얼 문서 · [문서 보기](https://dcv-lab.github.io/tutorial/) |
 | [unimaker-frontend](https://github.com/DCV-lab/unimaker-frontend) | 음악과 그림을 고르면 Deforum 움직임 스케줄을 만드는 프론트엔드 · [데모](https://unimaker-frontend.vercel.app) |
 | [unimaker-backend](https://github.com/DCV-lab/unimaker-backend) | Stable Diffusion WebUI 확장으로 구현한 Deforum API 백엔드 |
-| [team-showcase](https://github.com/DCV-lab/team-showcase) | 결과물 시연 페이지 · [쇼케이스](https://team-showcase-six.vercel.app) |
+| [team-showcase](https://github.com/DCV-lab/team-showcase) | 결과물 시연 페이지 · [쇼케이스](https://dcv-showcase.vercel.app) |
 
 <br/>
 
